@@ -16,6 +16,7 @@ __pycache__/
 
 # DO NOT commit credentials
 profiles.yml
+dbt_project.yml
 
 # IDE
 .vscode/
