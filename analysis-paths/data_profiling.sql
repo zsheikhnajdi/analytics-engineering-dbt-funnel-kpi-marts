@@ -1,12 +1,10 @@
 /* =====================================================================
    DATA VALIDATION & PROFILING QUERIES (Manual Checks)
-   Project: dbt_enpal_assessment (Pipedrive Analytics)
    Purpose:
      - Quick sanity checks on raw source tables (public.*)
      - Validation checks on dbt outputs (public_pipedrive_analytics.*)
    Notes:
      - These queries are for exploration/manual validation (not dbt models).
-     - Run sections as needed (do not run DROP unless you really want it).
    ===================================================================== */
 
 -- ---------------------------------------------------------------------
