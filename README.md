@@ -161,9 +161,6 @@ order by month;
 Note: `profiles.yml` is not included for security reasons. Please configure your local dbt profile using the credentials provided in the assignment instructions.
 
 
-## Original Assignment Instructions
-The following section contains the original instructions provided for the take-home assessment.
-
 ## Setup
 
 1. Download Docker Desktop (if you don’t have installed) using the official website, install and launch.
